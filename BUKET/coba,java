@@ -1,8 +1,0 @@
-class Buketuang extends Buket {
-    private double nominalUang;
-
-    public Buketuang (double nominalUang) {
-        super("Buket Uang (nominal Rp" + nominalUang + ")", nominalUang);
-        this.nominalUang = nominalUang;
-    }
-}
